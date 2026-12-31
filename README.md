@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8630,100:FF5E8A&height=200&section=header&text=Wamom&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Self-hosting%2C%20Discord%20bots%20%26%20OCR&descAlignY=58&descSize=16" width="100%" alt="Wamom" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8630,100:FF5E8A&height=200&section=header&text=Wamom&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Self-hosting%20%2F%20Discord%20bots%20%2F%20OCR&descAlignY=58&descSize=16" width="100%" alt="Wamom" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF8630&center=true&vCenter=true&width=640&lines=Self-hosted+Misskey+admin;Discord+bot+developer;Project+Sekai+result+OCR;Voice+synthesis+%26+UTAU)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF8630&center=true&vCenter=true&width=640&lines=Self-hosted+Misskey+admin;Discord+bot+developer;Project+Sekai+result+OCR;Voice+synthesis+and+UTAU)](https://git.io/typing-svg)
 
 [![wamom.f5.si](https://img.shields.io/badge/wamom.f5.si-ff8630?style=for-the-badge&logo=homeassistant&logoColor=fff)](https://wamom.f5.si)
 [![Misskey](https://img.shields.io/badge/%40Wamom%40sns.wamom.f5.si-8ab942?style=for-the-badge&logo=misskey&logoColor=fff)](https://sns.wamom.f5.si/@Wamom)
